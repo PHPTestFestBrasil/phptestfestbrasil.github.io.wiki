@@ -1,0 +1,32 @@
+# Como participar do PHPTestFest usando a ferramenta herdphp/docker-phpqa
+
+- Repositório da ferramenta herdphp/docker-phpqa: https://github.com/herdphp/docker-phpqa
+- Repositório oficial do código-fonte do PHP: http://github.com/php/php-src
+
+## Preparação
+
+### Instalação do phpqa e docker
+
+Primeiramente, instale a ferramenta [herdphp/docker-phpqa](https://github.com/herdphp/docker-phpqa) e sua dependência, o [Docker](https://www.docker.com/). Dessa forma, você terá disponível em seu terminal o comando `phpqa`.
+
+### Repositórios git: upstream (oficial), origin (fork) e local
+
+#### Primeira vez
+
+Faça o fork do repositório oficial do código-fonte do PHP.
+
+Em seguida, faça o clone do seu repositório para seu computador (em sua máquina, ficará um apontamento para o seu **fork**, como um *remote* do git chamado de *origin*).
+
+Após isso, na sua máquina, adicione um apontamento para o repositório oficial, chamando ele de *upstream* (essa é uma convenção do uso do git no mundo open source, onde seu *fork* é o *origin* e o repositório principal, no qual seu **fork** é baseado, fica sendo o *upstream*).
+
+#### Atualização
+
+Você precisa atualizar os seus repositórios, fork e local, para que fiquem sincronizados com o oficial.
+
+
+
+
+
+
+
+
