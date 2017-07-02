@@ -25,11 +25,11 @@ Você precisa atualizar os seus repositórios (fork, no GitHub e local, na sua m
 
 ```shell
 git stash -u
-
-#
-#
-#
-
+git fetch upstream --prune;
+git branch --set-upstream-to upstream/master master;
+for brname in `git branch -r | grep upstream | grep -v master | grep -v HEAD | sed -e 's/^[^\/]*\///'`; do git branch --track $brname upstream/$brname 2> /dev/null; git branch --set-upstream-to upstream/$brname $brname; done
+git pull --rebase upstream;
+git push --all origin;
 git stash pop
 ```
 
