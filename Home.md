@@ -14,4 +14,4 @@ Assim, colocaremos aqui as formas de te preparar tanto para participar do evento
 - [en] [Google Groups](https://groups.google.com/a/phpcommunity.org/forum/#!forum/testfest)
 - [en] [IRC Freenode](https://kiwiirc.com/client/irc.freenode.net#phptestfest)
 - [pt-br] [Slack PHPSP - #phptestfest](https://twitter.com/rogeriopradoj/status/884644259089051649)
-- [pt-br] [Telegram PHPTestFestBrasil](https://t.me/joinchat/CFblaEHDVp-Ryz-Q2gcXvg)
+- [pt-br] [Telegram PHPTestFestBrasil](https://t.me/PHPTestFestBrasil)
