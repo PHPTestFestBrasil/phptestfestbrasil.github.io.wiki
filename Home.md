@@ -8,12 +8,15 @@ Aproveite os materiais nas páginas, com vários tutoriais e informações inter
 
 ## Sites oficiais
 
-- https://phptestfest.org/
-- https://phptestfestbrasil.github.io/
+- Global: https://phptestfest.org/
+- Brasil: https://phptestfestbrasil.github.io/
 
 ## Canais de discussão
 
 - [en] [Google Groups](https://groups.google.com/a/phpcommunity.org/forum/#!forum/testfest)
 - [en] [IRC Freenode](https://kiwiirc.com/client/irc.freenode.net#phptestfest)
-- [pt-br] [Slack PHPSP - #phptestfest](https://twitter.com/rogeriopradoj/status/884644259089051649)
 - [pt-br] [Telegram PHPTestFestBrasil](https://t.me/PHPTestFestBrasil)
+
+## Ações já acontecendo nas comunidades brasileiras
+
+- PHPPR (PHP Paraná): https://docs.google.com/forms/d/e/1FAIpQLSe16uEVX9NzwHHhRQNmfRejdvujv-H5ZvCerqO6t-xifiebtw/viewform
