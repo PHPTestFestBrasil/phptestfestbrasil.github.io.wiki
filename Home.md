@@ -4,6 +4,8 @@ Os eventos do tipo Fest (Festival), como o TestFest e o TranslationFest, tem a i
 
 Assim, colocaremos aqui as formas de te preparar tanto para participar do evento mas também te capacitar para conseguir contribuir com os projetos e evoluir sempre que quiser e puder!
 
+Aproveite os materiais nas páginas, com vários tutoriais e informações interessantes!
+
 ## Sites oficiais
 
 - https://phptestfest.org/
