@@ -20,3 +20,4 @@ Aproveite os materiais nas páginas, com vários tutoriais e informações inter
 ## Ações já acontecendo nas comunidades brasileiras
 
 - PHPPR (PHP Paraná): https://docs.google.com/forms/d/e/1FAIpQLSe16uEVX9NzwHHhRQNmfRejdvujv-H5ZvCerqO6t-xifiebtw/viewform
+- PHP Rio: https://www.meetup.com/PHP-Rio/events/242117486/
