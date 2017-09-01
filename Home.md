@@ -23,3 +23,7 @@ Aproveite os materiais nas páginas, com vários tutoriais e informações inter
 - PHP Rio: https://www.meetup.com/PHP-Rio/events/242117486/
 - PHPSP: https://lflimeira.typeform.com/to/RZQCvI
 - PHPRS: https://www.meetup.com/PHP-RS/events/242969338/
+
+## Recursos
+
+- [PHPSP + TestFest, PHPSP+TestFest , #phpspMaisTestFest - referências - foundation](https://gist.github.com/rogeriopradoj/68f4372483814cba62d5)
