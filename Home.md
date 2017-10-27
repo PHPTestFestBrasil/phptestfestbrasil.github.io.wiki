@@ -28,5 +28,8 @@ Aproveite os materiais nas páginas, com vários tutoriais e informações inter
 
 - [PHPSP + TestFest, PHPSP+TestFest , #phpspMaisTestFest - referências - foundation](https://gist.github.com/rogeriopradoj/68f4372483814cba62d5)
 - [Artigo Vamos testar o PHP? - @lflimeira](https://medium.com/trainingcenter/vamos-testar-o-php-c0b020608678)
+- [Artigo Como escrever testes .phpt – parte 1? - @marcosptf](http://phpsp.org.br/como-escrever-testes-phpt-parte-1/)
+- [Artigo Como escrever testes .phpt para o php-src – parte 2? - @marcosptf](http://phpsp.org.br/como-escrever-testes-phpt-para-o-php-src-parte-2/)
+
 
 
