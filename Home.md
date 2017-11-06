@@ -9,20 +9,22 @@ Aproveite os materiais nas páginas, com vários tutoriais e informações inter
 ## Sites oficiais
 
 - Global: https://phptestfest.org/
-- Brasil: https://phptestfestbrasil.github.io/
+- Traduzido pt-br: https://phptestfest.org/pt-br/
 
 ## Canais de discussão
 
 - [en] [Google Groups](https://groups.google.com/a/phpcommunity.org/forum/#!forum/testfest)
-- [en] [IRC Freenode](https://kiwiirc.com/client/irc.freenode.net#phptestfest)
+- [en] [Slack PHPCommunity.org](http://slack.phpcommunity.org/)
 - [pt-br] [Telegram PHPTestFestBrasil](https://t.me/PHPTestFestBrasil)
 
 ## Ações já acontecendo nas comunidades brasileiras
 
-- PHPPR (PHP Paraná): https://docs.google.com/forms/d/e/1FAIpQLSe16uEVX9NzwHHhRQNmfRejdvujv-H5ZvCerqO6t-xifiebtw/viewform
-- PHP Rio: https://www.meetup.com/PHP-Rio/events/242117486/
-- PHPSP: https://lflimeira.typeform.com/to/RZQCvI
-- PHPRS: https://www.meetup.com/PHP-RS/events/242969338/
+- PHPPR (PHP Paraná): https://www.meetup.com/PHP-PR/events/242411169/ e https://www.meetup.com/PHP-PR/events/241653487/
+- PHPRS (Rio Grande do Sul): https://www.meetup.com/PHP-RS/events/242969338/ e https://www.meetup.com/PHP-RS/events/243563156/
+- PHP Rio (PHP Rio de Janeiro): https://www.meetup.com/PHP-Rio/events/242117486/
+- PHPDF (PHP Distrito Federal): https://www.meetup.com/php-df/events/244578958/
+- PHPSP (PHP São Paulo): https://www.meetup.com/php-sp/events/244578790/
+- **Todos**: https://github.com/PHPTestFestBrasil/2017
 
 ## Recursos
 
@@ -31,5 +33,8 @@ Aproveite os materiais nas páginas, com vários tutoriais e informações inter
 - [Artigo Como escrever testes .phpt – parte 1? - @marcosptf](http://phpsp.org.br/como-escrever-testes-phpt-parte-1/)
 - [Artigo Como escrever testes .phpt para o php-src – parte 2? - @marcosptf](http://phpsp.org.br/como-escrever-testes-phpt-para-o-php-src-parte-2/)
 
+## Ferramentas
 
+- Vagrant: https://github.com/PHPTestFestBrasil/vagrant-phptt
+- Linha de comando global `phptt` + docker: https://github.com/PHPTestFestBrasil/phptt
 
